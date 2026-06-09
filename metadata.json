@@ -1,0 +1,6 @@
+{
+  "name": "Love Island 8 Exclusive Download Portal",
+  "description": "Exclusive high-speed download portal for Love Island Season 8 all episodes, unseen bits, specials, and the reunion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
