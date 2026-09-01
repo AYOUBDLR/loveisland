@@ -134,7 +134,7 @@ export default function App() {
         {/* Top Header Warning Bar */}
         <div id="header-topbar" className="w-full bg-gradient-to-r from-pink-500 via-rose-500 to-orange-500 text-white py-3.5 px-4 text-center font-semibold text-xs tracking-wider flex items-center justify-center gap-1.5 uppercase font-sans shadow-md">
           <Sparkles className="w-4 h-4 text-amber-300 animate-pulse fill-amber-200" id="sparkle-icon" />
-          <span>EXCLUSIVE SEASON 8 DOWNLOAD PORTAL</span>
+          <span>EXCLUSIVE S8 REUNION DOWNLOAD PORTAL</span>
         </div>
 
         {/* Profile / Avatar Center Block */}
@@ -145,7 +145,7 @@ export default function App() {
             <div id="avatar-ring-inner" className="w-full h-full rounded-full overflow-hidden bg-slate-950 border-[3px] border-[#0c1221]">
               <img
                 src={beachHeart}
-                alt="Love Island 8 Golden Beach Heart"
+                alt="Love Island S8 Reunion"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover select-none scale-105 transition-transform duration-700 hover:scale-115"
                 id="beach-heart-img"
@@ -164,9 +164,9 @@ export default function App() {
           {/* Elegant Display Title */}
           <h1 
             id="island-title" 
-            className="text-4xl sm:text-5xl font-serif font-black uppercase text-center mt-5 mb-2 tracking-tight bg-gradient-to-b from-white via-slate-100 to-slate-300 bg-clip-text text-transparent drop-shadow-sm"
+            className="text-3xl sm:text-4xl font-serif font-black uppercase text-center mt-5 mb-2 tracking-tight bg-gradient-to-b from-white via-slate-100 to-slate-300 bg-clip-text text-transparent drop-shadow-sm px-2"
           >
-            LOVE ISLAND 8
+            LOVE ISLAND S8 EPISODE REUNION
           </h1>
 
           {/* Status Badge */}
@@ -206,7 +206,7 @@ export default function App() {
           <div id="media-aspect-ratio" className="aspect-video w-full relative">
             <img
               src={villaNight}
-              alt="Love Island Season 8 Villa Nights"
+              alt="Love Island S8 Reunion"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               id="villa-night-img"
@@ -221,7 +221,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Center Pill Button - 'CLICK TO DOWNLOAD ENTIRE SEASON' */}
+            {/* Center Pill Button - 'CLICK TO DOWNLOAD REUNION' */}
             <div className="absolute bottom-10 left-1/2 -translate-x-1/2 w-4/5 text-center">
               <button 
                 id="overlay-banner-button"
@@ -229,7 +229,7 @@ export default function App() {
                 className="bg-white text-pink-600 hover:text-rose-700 font-sans font-black text-[11px] sm:text-xs py-2.5 px-4 rounded-full tracking-widest shadow-xl flex items-center justify-center gap-1.5 w-full uppercase transition-all transform hover:scale-102 active:scale-98 select-none border border-pink-100"
               >
                 <Download className="w-3.5 h-3.5" />
-                <span>CLICK TO DOWNLOAD ENTIRE SEASON</span>
+                <span>CLICK TO DOWNLOAD REUNION EPISODE</span>
               </button>
             </div>
 
@@ -244,13 +244,13 @@ export default function App() {
         {/* Download Headings and Primary Button area */}
         <div id="action-heading-group" className="w-[90%] text-center mt-6">
           <h2 id="download-title" className="font-serif font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-tight">
-            Download All Season 8 Episodes in Full HD
+            Download Love Island S8 Reunion Episode in Full HD
           </h2>
           <p id="download-description" className="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed font-sans px-1">
-            Get instant download access to all episodes, Unseen Bits, Aftersun specials, and the Reunion. <span className="text-pink-400 font-bold uppercase">100% Free</span>. Takes less than 60 seconds.
+            Get instant download access to the complete Season 8 Reunion special, uncut moments, and Aftersun clips. <span className="text-pink-400 font-bold uppercase">100% Free</span>. Takes less than 60 seconds.
           </p>
 
-          {/* Core Master Gradient Button - 'DOWNLOAD EPISODES' */}
+          {/* Core Master Gradient Button - 'DOWNLOAD REUNION EPISODE' */}
           <div id="cta-button-container" className="mt-5">
             <button
               id="main-download-button"
@@ -260,7 +260,7 @@ export default function App() {
               }`}
             >
               <Download className="w-5 h-5 stroke-[2.5] animate-bounce" />
-              <span>DOWNLOAD EPISODES</span>
+              <span>DOWNLOAD REUNION EPISODE</span>
             </button>
           </div>
 
@@ -286,7 +286,7 @@ export default function App() {
               </div>
               <div id="step-desc-1" className="flex flex-col text-left">
                 <span className="text-xs sm:text-xs font-black text-white uppercase tracking-wider">
-                  CLICK DOWNLOAD EPISODES BUTTON
+                  CLICK DOWNLOAD REUNION BUTTON
                 </span>
                 <span className="text-[11px] text-slate-400 mt-1 leading-relaxed">
                   Press the pink CTA button above to load active cloud mirrors.
